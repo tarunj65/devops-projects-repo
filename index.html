@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Server Test Page</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+        }
+        .status-badge {
+            background-color: #2ecc71;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        h1 { margin: 10px 0; color: #2c3e50; }
+        p { color: #7f8c8d; font-size: 1.1em; }
+        .timestamp {
+            margin-top: 20px;
+            font-size: 0.85em;
+            color: #95a5a6;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="status-badge">ONLINE</div>
+        <h1>Success!</h1>
+        <p>Your web server is running and reachable.</p>
+        
+        <div class="timestamp">
+            <p><strong>Client Time:</strong> <span id="time"></span></p>
+        </div>
+    </div>
+
+    <script>
+        // Displays current browser time to verify the page isn't statically cached
+        document.getElementById('time').innerText = new Date().toLocaleString();
+    </script>
+</body>
+</html>
+
